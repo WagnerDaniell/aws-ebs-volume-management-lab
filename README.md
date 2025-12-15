@@ -269,13 +269,6 @@ sudo resize2fs /dev/nvme1n1p1
 # 3. Montar filesystem
 ```
 
-### **Próximos Passos Recomendados**
-1. **EBS Encryption**: Habilitar criptografia para volumes sensíveis
-2. **Multi-Attach**: Configurar volumes para múltiplas instâncias (io2)
-3. **Lifecycle Manager**: Automatizar snapshots
-4. **Cross-Region Copy**: Replicar snapshots para outras regiões
-5. **Performance Monitoring**: Configurar alarmes no CloudWatch
-
 ---
 
 **Laboratório Concluído com Sucesso!** ✅  
